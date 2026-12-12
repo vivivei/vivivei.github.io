@@ -81,6 +81,8 @@ a:hover { color: #000; }
 /* ===== 작품 페이지용 ===== */
 .work-meta { font-size: 14px; color: #888; margin: -50px 0 50px; }
 
+.work-meta-top { margin: 0 0 30px; }   /* 제목 없이 맨 위에 올 때 */
+
 .work-text { font-size: 15px; margin: 0 0 20px; }
 
 .embed {                 /* 유튜브·비메오 영상을 16:9로 꽉 차게 */
@@ -107,6 +109,19 @@ a:hover { color: #000; }
   letter-spacing: 0.05em;
   margin-bottom: 16px;
 }
+
+.work-video {             /* 작품 영상 */
+  display: block;
+  width: 100%;
+  background: #000;
+}
+
+.work-prose { font-size: 15px; }          /* 문단으로 된 긴 설명 */
+.work-prose p { margin-bottom: 18px; }
+
+.work-parts { margin-top: 36px; }         /* Part 1~4 목록 */
+
+.work-credit { font-size: 14px; color: #888; }
 
 .line {                   /* 구분선 */
   border: 0;
