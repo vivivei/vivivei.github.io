@@ -17,7 +17,9 @@ a:hover { color: #000; }
 /* ===== 전체 틀: 왼쪽 사이드바 + 오른쪽 본문 ===== */
 .layout {
   display: flex;
-  padding: 0 10%;
+  max-width: 1240px;   /* 메뉴+본문 전체 폭 */
+  margin: 0 auto;      /* 양옆 여백을 똑같이 → 화면 가운데 정렬 */
+  padding: 0 40px;
 }
 
 /* ===== 왼쪽 사이드바 ===== */
@@ -116,8 +118,13 @@ a:hover { color: #000; }
   background: #000;
 }
 
-.work-prose { font-size: 15px; }          /* 문단으로 된 긴 설명 */
-.work-prose p { margin-bottom: 18px; }
+.work-prose {             /* 문단으로 된 긴 설명 */
+  font-size: 15px;
+  line-height: 1.85;      /* 줄 간격 */
+  max-width: 600px;       /* 한 줄이 너무 길지 않게 */
+  margin: 0 auto;
+}
+.work-prose p { margin-bottom: 22px; }   /* 문단 사이 간격 */
 
 .work-parts { margin-top: 36px; }         /* Part 1~4 목록 */
 
