@@ -1,120 +1,62 @@
-/* ===== 기본 설정 ===== */
-* { box-sizing: border-box; margin: 0; padding: 0; }
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>vei | Sound & Media Artist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
 
-html { scroll-behavior: smooth; }   /* Back to Top 누르면 부드럽게 올라감 */
+  <div class="layout">
 
-body {
-  font-family: "Times New Roman", Times, serif;  /* 영문은 세리프체, 한글은 시스템 기본 글꼴 */
-  color: #555;
-  background: #fff;
-  line-height: 1.6;
-  word-break: keep-all;   /* 한글이 단어 중간에서 끊기지 않게 */
-}
+    <!-- ===== 왼쪽 사이드바 (모든 페이지에 똑같이 복사) ===== -->
+    <aside class="sidebar">
+      <a href="index.html"><img class="profile" src="images/profile.png" alt="vei"></a>
 
-a { color: inherit; text-decoration: none; }
-a:hover { color: #000; }
+      <nav class="nav">
+        <a href="index.html" class="active">About</a>
 
-/* ===== 전체 틀: 왼쪽 사이드바 + 오른쪽 본문 ===== */
-.layout {
-  display: flex;
-  padding: 0 10%;
-}
+        <p class="nav-heading">WORK</p>
+        <a href="accent.html">2026 ACCENT</a>
+        <a href="mua.html">무아(無我)</a>
 
-/* ===== 왼쪽 사이드바 ===== */
-.sidebar {
-  width: 215px;
-  flex-shrink: 0;
-  position: sticky;      /* 스크롤해도 왼쪽 메뉴가 따라옴 */
-  top: 0;
-  align-self: flex-start;
-  padding-top: 162px;
-}
+        <a href="contact.html" class="contact">Contact</a>
+      </nav>
+    </aside>
 
-.profile {
-  display: block;
-  width: 100%;
-}
+    <!-- ===== 오른쪽 본문 ===== -->
+    <main class="content">
+      <h1 class="page-title">ABOUT</h1>
 
-.nav { margin-top: 64px; font-size: 14px; }
+      <h2 class="artist-name">vei</h2>
 
-.nav a { display: block; color: #888; margin-bottom: 12px; }
-.nav a:hover { color: #000; }
-.nav a.active { color: #111; }          /* 지금 보고 있는 페이지 */
+      <p class="bio">
+        vei is a Sound &amp; Media Artist based in Seoul and London.
+        Grounded in phenomenology, her work visualises and sonifies phenomena arising from a wide range of materials,
+        along with the memories, environments and states of consciousness entwined with them, through her own aesthetic.
+        Her music is rooted in contemporary electronic genres such as IDM, experimental and musique concrète,
+        reconstructing the distinctive textures of a given subject in an idiosyncratic way.
+        In her media works, she infuses specific subjects or concepts with her worldview and philosophy,
+        connecting the past and future of human civilisation and nature into a single line.
+      </p>
 
-.nav-heading {
-  font-size: 11px;
-  font-weight: bold;
-  color: #111;
-  letter-spacing: 0.03em;
-  margin: 40px 0 22px;
-}
+      <p class="divider">-</p>
 
-.nav .contact { margin-top: 44px; }
+      <p class="bio">
+        vei는 서울과 런던을 기반으로 하는 사운드 &amp; 미디어 아티스트다.
+        그녀의 작품들은 현상학을 바탕으로, 다양한 물질에서 비롯된 현상과 그에 얽힌 기억, 환경, 의식을
+        자신만의 미학을 바탕으로 시청각화한다.
+        음악은 IDM, 익스페리멘탈, 구체음악 등 동시대 전자음악에 뿌리를 두며,
+        특정 대상이 지닌 고유한 텍스처를 독자적인 방식으로 재구성한다.
+        미디어 작업에서는 특정 대상이나 개념에 자신의 세계관과 철학을 녹여,
+        인류 문명과 자연의 과거와 미래를 하나의 선으로 잇는다.
+      </p>
 
-/* ===== 오른쪽 본문 ===== */
-.content {
-  flex: 1;
-  max-width: 800px;
-  margin-left: 140px;
-  padding: 50px 0 90px;
-  text-align: center;
-}
+      <a href="#top" class="back-to-top">↑ Back to Top</a>
+    </main>
 
-.page-title {
-  font-size: 30px;
-  font-weight: bold;
-  color: #111;
-  margin-bottom: 70px;
-}
+  </div>
 
-.artist-name {
-  font-size: 28px;
-  font-weight: normal;
-  color: #444;
-  margin-bottom: 80px;
-}
-
-.bio { font-size: 15px; }
-
-.divider { margin: 20px 0; }
-
-/* ===== 작품 페이지용 ===== */
-.work-meta { font-size: 14px; color: #888; margin: -50px 0 50px; }
-
-.work-text { font-size: 15px; margin: 40px 0; }
-
-.embed {                 /* 유튜브·비메오 영상을 16:9로 꽉 차게 */
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  background: #f2f2f2;
-  margin: 30px 0;
-}
-.embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-
-.work-image { display: block; width: 100%; margin: 30px 0; }
-
-.contact-list { font-size: 15px; line-height: 2.2; }
-.contact-list a { border-bottom: 1px solid #ccc; }
-
-/* ===== Back to Top ===== */
-.back-to-top {
-  display: inline-block;
-  margin-top: 160px;
-  font-size: 17px;
-  color: #999;
-}
-
-/* ===== 휴대폰 화면 (폭 900px 이하) ===== */
-@media (max-width: 900px) {
-  .layout { flex-direction: column; padding: 0 24px; }
-  .sidebar { position: static; width: 100%; padding-top: 40px; text-align: center; }
-  .profile { width: 160px; margin: 0 auto; }
-  .nav { margin-top: 30px; }
-  .nav-heading { margin: 24px 0 14px; }
-  .nav .contact { margin-top: 24px; }
-  .content { margin-left: 0; padding-top: 40px; }
-  .page-title { margin-bottom: 40px; }
-  .artist-name { margin-bottom: 40px; }
-  .back-to-top { margin-top: 80px; }
-}
+</body>
+</html>
