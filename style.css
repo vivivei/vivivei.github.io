@@ -81,7 +81,7 @@ a:hover { color: #000; }
 /* ===== 작품 페이지용 ===== */
 .work-meta { font-size: 14px; color: #888; margin: -50px 0 50px; }
 
-.work-text { font-size: 15px; margin: 40px 0; }
+.work-text { font-size: 15px; margin: 0 0 20px; }
 
 .embed {                 /* 유튜브·비메오 영상을 16:9로 꽉 차게 */
   position: relative;
@@ -92,7 +92,28 @@ a:hover { color: #000; }
 }
 .embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
-.work-image { display: block; width: 100%; margin: 30px 0; }
+.work-image { display: block; width: 100%; margin: 0 0 24px; }   /* 사진 사이 간격 24px */
+
+.work-subtitle {          /* 사진 아래 작품 제목 */
+  font-size: 20px;
+  font-weight: normal;
+  color: #333;
+  margin: 80px 0 50px;
+}
+
+.work-label {             /* — Artwork Description — 같은 작은 제목 */
+  font-size: 13px;
+  color: #999;
+  letter-spacing: 0.05em;
+  margin-bottom: 16px;
+}
+
+.line {                   /* 구분선 */
+  border: 0;
+  border-top: 1px solid #ddd;
+  width: 60%;
+  margin: 50px auto;
+}
 
 .contact-list { font-size: 15px; line-height: 2.2; }
 .contact-list a { border-bottom: 1px solid #ccc; }
