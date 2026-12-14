@@ -53,6 +53,7 @@ a:hover { color: #000; }
 
 .nav .contact { margin-top: 44px; }
 
+
 /* ===== 오른쪽 본문 ===== */
 .content {
   flex: 1;
@@ -109,7 +110,7 @@ a:hover { color: #000; }
   font-size: 13px;
   color: #999;
   letter-spacing: 0.05em;
-  margin-bottom: 16px;
+  margin: 40px 0 16px;
 }
 
 .work-video {             /* 작품 영상 */
@@ -140,6 +141,22 @@ a:hover { color: #000; }
 .contact-list { font-size: 15px; line-height: 2.2; }
 .contact-list a { border-bottom: 1px solid #ccc; }
 
+/* ===== CONTRIBUTIONS 페이지용 ===== */
+.album-cover {            /* 앨범 커버: 정사각형이라 너무 커지지 않게 */
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto 24px;
+}
+
+.ext-link {               /* 게임·앨범 외부 링크 */
+  display: inline-block;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #555;
+  border-bottom: 1px solid #ccc;
+}
+
 /* ===== Back to Top ===== */
 .back-to-top {
   display: inline-block;
@@ -156,6 +173,7 @@ a:hover { color: #000; }
   .nav { margin-top: 30px; }
   .nav-heading { margin: 24px 0 14px; }
   .nav .contact { margin-top: 24px; }
+  .work-meta { margin-top: -20px; }
   .content { margin-left: 0; padding-top: 40px; }
   .page-title { margin-bottom: 40px; }
   .artist-name { margin-bottom: 40px; }
